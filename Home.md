@@ -7,7 +7,16 @@ School Management System Plays an essential role in the current educational syst
 To better perform the school administrative activities of educational institute and to assure parents the real-time progress and security of their children, educational institutes utilizes School Management software nowadays. Such applications often offer many features that help to enhance the performance of schools with minimum efforts. School Management software does it by avoiding the manual paper works and automation of many academic and administrative activities.
 # EXISTING SYSTEM:
 In the current system we need to keep a number of records related to the student and want to enter the details of the student and the marks manually. In this system only the teacher or the school authority views the mark of the student and they want to enter the details of the student. 
+
 This is time consuming and has much cost.Teachers may want to associate a student with his parent or emergency persons for disciplinary measures which need searching of the students record in the record office. It has been difficult to search a record from thousands of such records and observed that students can take any person claiming that he/she is their parent or emergency person which creates problem in control of students.
+
+# PROPOSED SYSTEM:
+In our proposed system we have the provision for adding the details of the students by themselves. So the overhead of the school authorities and the teachers is become less. Another advantage of the system is that it is very easy to edit the details of the student and delete a student when it found unnecessary. The marks of the student are added in the database and so students can also view the marks whenever they want.Our proposed system has several advantages:User friendly interface
+Fast access to database
+Less error
+More Storage Capacity
+Search facility
+
 # Some Modules Involved are:
 ## Student Information:
 Attendance, homework, discipline, grades and achievements! Every information that is related to students can be easily accessed using a school management system.
